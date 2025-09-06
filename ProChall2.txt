@@ -1,0 +1,6 @@
+Enter your first name: Alessandro
+Enter your middle name: Greco
+Enter your last name: Munoz
+
+My name is: Alessandro Greco Munoz
+My initials are: AGM
